@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 66 | 27 | 39 | 0 |
+| 67 | 28 | 39 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 5 days | 30 |
+| 5 days | 5 days | 31 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-01 | 1 |
 | 2026-11-02 | 3 |
 | 2026-11-03 | 1 |
 | 2026-11-04 | 1 |
@@ -29,29 +28,30 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 1 |
 | 2026-11-27 | 2 |
 | 2026-11-28 | 2 |
+| 2026-11-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 30 | 45% |
-| Two Pointers | 25 | 38% |
-| Hash Table | 16 | 24% |
+| Array | 31 | 46% |
+| Two Pointers | 25 | 37% |
+| Hash Table | 17 | 25% |
 | Linked List | 12 | 18% |
 | String | 12 | 18% |
-| Dynamic Programming | 9 | 14% |
-| Sorting | 9 | 14% |
+| Sorting | 10 | 15% |
+| Dynamic Programming | 9 | 13% |
+| Math | 9 | 13% |
 | Database | 8 | 12% |
-| Math | 8 | 12% |
-| Binary Search | 6 | 9% |
+| Binary Search | 7 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 30 |
-| [Binary Search](Topics/binary-search/) | 6 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Array](Topics/array/) | 31 |
+| [Binary Search](Topics/binary-search/) | 7 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
@@ -61,11 +61,11 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 10 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 5 |
 | [Greedy](Topics/greedy/) | 6 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Linked List](Topics/linked-list/) | 12 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
@@ -75,7 +75,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 5 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
-| [Sorting](Topics/sorting/) | 9 |
+| [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
 | [Two Pointers](Topics/two-pointers/) | 26 |
