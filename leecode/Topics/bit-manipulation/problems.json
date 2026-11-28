@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-08T08:57:34.872Z",
+  "updatedAt": "2026-11-28T21:05:47.036Z",
   "problems": [
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "leecode/0268-missing-number/",
+      "readmePath": "leecode/0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0268-missing-number.java",
+          "path": "leecode/0268-missing-number/Java/0268-missing-number.java",
+          "sha": "bf1c163edb9fe528b7e6cc47d2ffef4072f5c4dd",
+          "lastSyncedAt": "2026-11-28T21:05:47.036Z"
+        }
+      ]
+    },
     {
       "frontendId": "287",
       "title": "Find the Duplicate Number",
