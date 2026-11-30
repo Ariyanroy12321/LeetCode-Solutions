@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-22T19:34:07.315Z",
+  "updatedAt": "2026-11-30T19:11:42.561Z",
   "problems": [
     {
       "frontendId": "2",
@@ -83,7 +83,7 @@
           "filename": "0206-reverse-linked-list.java",
           "path": "leecode/0206-reverse-linked-list/Java/0206-reverse-linked-list.java",
           "sha": "9732fe67ec7c92cbef6cdd63d8427cd8f4edea22",
-          "lastSyncedAt": "2026-11-08T08:58:26.598Z"
+          "lastSyncedAt": "2026-11-30T19:11:42.561Z"
         }
       ]
     },
