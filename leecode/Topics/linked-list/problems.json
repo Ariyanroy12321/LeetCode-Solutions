@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-30T18:09:24.184Z",
+  "updatedAt": "2026-11-30T18:50:47.060Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "leecode/0021-merge-two-sorted-lists/Java/0021-merge-two-sorted-lists.java",
           "sha": "e178df5d741e3a8763772f3a6be738e49dd042de",
           "lastSyncedAt": "2026-11-22T19:34:07.315Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "82",
+      "title": "Remove Duplicates from Sorted List II",
+      "slug": "remove-duplicates-from-sorted-list-ii",
+      "problemName": "0082-remove-duplicates-from-sorted-list-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+      "folderPath": "leecode/0082-remove-duplicates-from-sorted-list-ii/",
+      "readmePath": "leecode/0082-remove-duplicates-from-sorted-list-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0082-remove-duplicates-from-sorted-list-ii.java",
+          "path": "leecode/0082-remove-duplicates-from-sorted-list-ii/Java/0082-remove-duplicates-from-sorted-list-ii.java",
+          "sha": "a4c9c3e9162e9e948ccd50172049c6e73a45fd88",
+          "lastSyncedAt": "2026-11-30T18:50:47.060Z"
         }
       ]
     },
