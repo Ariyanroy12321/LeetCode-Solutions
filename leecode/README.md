@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 69 | 28 | 40 | 1 |
+| 70 | 29 | 40 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 32 |
+| 2 days | 5 days | 33 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-03 | 1 |
 | 2026-11-04 | 1 |
 | 2026-11-06 | 9 |
 | 2026-11-08 | 1 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-11-28 | 2 |
 | 2026-11-29 | 2 |
 | 2026-12-01 | 1 |
+| 2026-12-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 32 | 46% |
-| Two Pointers | 26 | 38% |
+| Two Pointers | 26 | 37% |
 | Hash Table | 18 | 26% |
 | Linked List | 13 | 19% |
 | String | 12 | 17% |
+| Math | 10 | 14% |
 | Sorting | 10 | 14% |
 | Dynamic Programming | 9 | 13% |
-| Math | 9 | 13% |
-| Database | 8 | 12% |
+| Database | 8 | 11% |
 | Binary Search | 7 | 10% |
 
 ## Topics
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Linked List](Topics/linked-list/) | 13 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 9 |
+| [Math](Topics/math/) | 10 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
