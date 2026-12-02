@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 70 | 29 | 40 | 1 |
+| 71 | 30 | 40 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 5 days | 33 |
+| 3 days | 5 days | 34 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 1 |
 | 2026-11-06 | 9 |
 | 2026-11-08 | 1 |
 | 2026-11-09 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-11-29 | 2 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 46% |
+| Array | 32 | 45% |
 | Two Pointers | 26 | 37% |
-| Hash Table | 18 | 26% |
-| Linked List | 13 | 19% |
-| String | 12 | 17% |
+| Hash Table | 18 | 25% |
+| Linked List | 13 | 18% |
+| String | 13 | 18% |
 | Math | 10 | 14% |
 | Sorting | 10 | 14% |
 | Dynamic Programming | 9 | 13% |
@@ -77,6 +77,6 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 13 |
+| [String](Topics/string/) | 14 |
 | [Two Pointers](Topics/two-pointers/) | 27 |
 <!---LeetHub Summary End-->
