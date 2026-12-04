@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T19:36:55.414Z",
+  "updatedAt": "2026-12-04T19:37:48.782Z",
   "problems": [
     {
       "frontendId": "3",
@@ -303,7 +303,7 @@
           "filename": "3884-first-matching-character-from-both-ends.java",
           "path": "leecode/3884-first-matching-character-from-both-ends/Java/3884-first-matching-character-from-both-ends.java",
           "sha": "96ba68651418c503bd719075179c29f719777dc2",
-          "lastSyncedAt": "2026-12-04T19:36:55.414Z"
+          "lastSyncedAt": "2026-12-04T19:37:48.782Z"
         }
       ]
     }
