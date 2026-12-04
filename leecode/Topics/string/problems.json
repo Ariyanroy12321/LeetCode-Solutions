@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T21:14:15.740Z",
+  "updatedAt": "2026-12-04T19:36:55.414Z",
   "problems": [
     {
       "frontendId": "3",
@@ -284,6 +284,26 @@
           "path": "leecode/2351-first-letter-to-appear-twice/Java/2351-first-letter-to-appear-twice.java",
           "sha": "5b864b612656b501f8b599c03959a0bc81201967",
           "lastSyncedAt": "2026-11-08T08:56:18.151Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "leecode/3884-first-matching-character-from-both-ends/",
+      "readmePath": "leecode/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "leecode/3884-first-matching-character-from-both-ends/Java/3884-first-matching-character-from-both-ends.java",
+          "sha": "96ba68651418c503bd719075179c29f719777dc2",
+          "lastSyncedAt": "2026-12-04T19:36:55.414Z"
         }
       ]
     }
