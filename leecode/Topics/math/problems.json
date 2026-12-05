@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T20:40:14.069Z",
+  "updatedAt": "2026-12-05T20:12:38.451Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "leecode/0048-rotate-image/Java/0048-rotate-image.java",
           "sha": "1144f7c18ce065414200af32f6356698cde8f511",
           "lastSyncedAt": "2026-11-26T19:24:24.491Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "leecode/0066-plus-one/",
+      "readmePath": "leecode/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0066-plus-one.java",
+          "path": "leecode/0066-plus-one/Java/0066-plus-one.java",
+          "sha": "e5d4c5359e8a6559c27fb7e9358b6e7f79818c62",
+          "lastSyncedAt": "2026-12-05T20:12:38.451Z"
         }
       ]
     },
