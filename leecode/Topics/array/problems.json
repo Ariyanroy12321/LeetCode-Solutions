@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T20:12:38.451Z",
+  "updatedAt": "2026-12-09T16:34:18.523Z",
   "problems": [
     {
       "frontendId": "1",
@@ -684,6 +684,26 @@
           "path": "leecode/1749-maximum-absolute-sum-of-any-subarray/Java/1749-maximum-absolute-sum-of-any-subarray.java",
           "sha": "b45744ee75a5c28fa58121a347bcf15bce27a5a6",
           "lastSyncedAt": "2026-11-19T22:05:47.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "leecode/1929-concatenation-of-array/",
+      "readmePath": "leecode/1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1929-concatenation-of-array.java",
+          "path": "leecode/1929-concatenation-of-array/Java/1929-concatenation-of-array.java",
+          "sha": "53e15f75ccc89043cc8199a9bfa1d4597160cade",
+          "lastSyncedAt": "2026-12-09T16:34:18.523Z"
         }
       ]
     }
