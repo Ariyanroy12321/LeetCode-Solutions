@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-09T16:34:18.523Z",
+  "updatedAt": "2026-12-09T16:35:03.302Z",
   "problems": [
     {
       "frontendId": "844",
@@ -43,7 +43,7 @@
           "filename": "1929-concatenation-of-array.java",
           "path": "leecode/1929-concatenation-of-array/Java/1929-concatenation-of-array.java",
           "sha": "53e15f75ccc89043cc8199a9bfa1d4597160cade",
-          "lastSyncedAt": "2026-12-09T16:34:18.523Z"
+          "lastSyncedAt": "2026-12-09T16:35:03.302Z"
         }
       ]
     }
