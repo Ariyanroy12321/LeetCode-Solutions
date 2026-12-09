@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-08T08:58:49.705Z",
+  "updatedAt": "2026-12-09T16:34:18.523Z",
   "problems": [
     {
       "frontendId": "844",
@@ -24,6 +24,26 @@
           "path": "leecode/0844-backspace-string-compare/Java/0844-backspace-string-compare.java",
           "sha": "5546d3a24c3254f71dc16f3197cdf3a31d608acb",
           "lastSyncedAt": "2026-11-08T08:58:49.705Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "leecode/1929-concatenation-of-array/",
+      "readmePath": "leecode/1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1929-concatenation-of-array.java",
+          "path": "leecode/1929-concatenation-of-array/Java/1929-concatenation-of-array.java",
+          "sha": "53e15f75ccc89043cc8199a9bfa1d4597160cade",
+          "lastSyncedAt": "2026-12-09T16:34:18.523Z"
         }
       ]
     }
