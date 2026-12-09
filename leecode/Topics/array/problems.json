@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T16:35:03.302Z",
+  "updatedAt": "2026-12-09T17:44:46.048Z",
   "problems": [
     {
       "frontendId": "1",
@@ -644,6 +644,26 @@
           "path": "leecode/1186-maximum-subarray-sum-with-one-deletion/Java/1186-maximum-subarray-sum-with-one-deletion.java",
           "sha": "f51d4e3475c837c63aea9262142ce4be935fd8e2",
           "lastSyncedAt": "2026-11-23T10:49:04.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1470",
+      "title": "Shuffle the Array",
+      "slug": "shuffle-the-array",
+      "problemName": "1470-shuffle-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-the-array/",
+      "folderPath": "leecode/1470-shuffle-the-array/",
+      "readmePath": "leecode/1470-shuffle-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1470-shuffle-the-array.java",
+          "path": "leecode/1470-shuffle-the-array/Java/1470-shuffle-the-array.java",
+          "sha": "02877fa2189f9824d6a565ff974f09d8b40ce97c",
+          "lastSyncedAt": "2026-12-09T17:44:46.048Z"
         }
       ]
     },
