@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T17:50:32.078Z",
+  "updatedAt": "2026-12-12T21:36:51.901Z",
   "problems": [
     {
       "frontendId": "1",
@@ -744,6 +744,26 @@
           "path": "leecode/1929-concatenation-of-array/Java/1929-concatenation-of-array.java",
           "sha": "53e15f75ccc89043cc8199a9bfa1d4597160cade",
           "lastSyncedAt": "2026-12-09T16:35:03.302Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "problemName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "folderPath": "leecode/3732-maximum-product-of-three-elements-after-one-replacement/",
+      "readmePath": "leecode/3732-maximum-product-of-three-elements-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3732-maximum-product-of-three-elements-after-one-replacement.java",
+          "path": "leecode/3732-maximum-product-of-three-elements-after-one-replacement/Java/3732-maximum-product-of-three-elements-after-one-replacement.java",
+          "sha": "016eb8bb28e890957dbd205972a6638e670d1ba7",
+          "lastSyncedAt": "2026-12-12T21:36:51.901Z"
         }
       ]
     }
