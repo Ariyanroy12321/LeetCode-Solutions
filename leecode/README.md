@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 78 | 35 | 42 | 1 |
+| 79 | 36 | 42 | 1 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-09 | 3 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 49% |
-| Two Pointers | 27 | 35% |
+| Array | 38 | 48% |
+| Two Pointers | 27 | 34% |
 | Hash Table | 19 | 24% |
-| String | 14 | 18% |
-| Linked List | 13 | 17% |
+| String | 15 | 19% |
+| Linked List | 13 | 16% |
 | Math | 12 | 15% |
 | Sorting | 11 | 14% |
-| Dynamic Programming | 9 | 12% |
+| Dynamic Programming | 9 | 11% |
 | Database | 8 | 10% |
 | Binary Search | 7 | 9% |
 
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 11 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 15 |
+| [String](Topics/string/) | 16 |
 | [Two Pointers](Topics/two-pointers/) | 28 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
