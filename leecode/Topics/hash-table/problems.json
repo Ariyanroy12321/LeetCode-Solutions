@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-03T20:45:04.012Z",
+  "updatedAt": "2026-12-14T18:37:38.745Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "leecode/0457-circular-array-loop/Java/0457-circular-array-loop.java",
           "sha": "132045488bdda0a20fb8c532876b54847329e83f",
           "lastSyncedAt": "2026-11-08T08:57:06.772Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "leecode/0645-set-mismatch/",
+      "readmePath": "leecode/0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0645-set-mismatch.java",
+          "path": "leecode/0645-set-mismatch/Java/0645-set-mismatch.java",
+          "sha": "aca98c9c93eeee3f966874d33a28de8595a0b16f",
+          "lastSyncedAt": "2026-12-14T18:37:38.745Z"
         }
       ]
     },
