@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-27T22:07:14.580Z",
+  "updatedAt": "2026-12-16T23:10:48.463Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "leecode/1749-maximum-absolute-sum-of-any-subarray/Java/1749-maximum-absolute-sum-of-any-subarray.java",
           "sha": "b45744ee75a5c28fa58121a347bcf15bce27a5a6",
           "lastSyncedAt": "2026-11-19T22:05:47.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "leecode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "leecode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
+          "path": "leecode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/Java/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
+          "sha": "e82e0adcec350546540e05c0b5284ede945b03cc",
+          "lastSyncedAt": "2026-12-16T23:10:48.463Z"
         }
       ]
     }
