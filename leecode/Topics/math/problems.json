@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T19:41:34.525Z",
+  "updatedAt": "2026-12-19T19:41:54.489Z",
   "problems": [
     {
       "frontendId": "2",
@@ -203,7 +203,7 @@
           "filename": "0268-missing-number.java",
           "path": "leecode/0268-missing-number/Java/0268-missing-number.java",
           "sha": "bf1c163edb9fe528b7e6cc47d2ffef4072f5c4dd",
-          "lastSyncedAt": "2026-11-28T21:05:47.036Z"
+          "lastSyncedAt": "2026-12-19T19:41:54.489Z"
         }
       ]
     },
