@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-19T19:42:16.917Z",
+  "updatedAt": "2026-12-19T19:43:24.542Z",
   "problems": [
     {
       "frontendId": "167",
@@ -103,7 +103,7 @@
           "filename": "0633-sum-of-square-numbers.java",
           "path": "leecode/0633-sum-of-square-numbers/Java/0633-sum-of-square-numbers.java",
           "sha": "043e3125d53d5cf9ee570af5308a915b180b29fd",
-          "lastSyncedAt": "2026-11-19T22:35:22.207Z"
+          "lastSyncedAt": "2026-12-19T19:43:24.542Z"
         }
       ]
     },
