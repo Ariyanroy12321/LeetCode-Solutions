@@ -5,7 +5,7 @@
     "name": "Bubble Sort",
     "tagId": "79848"
   },
-  "updatedAt": "2026-11-08T08:59:24.837Z",
+  "updatedAt": "2026-12-19T19:47:25.609Z",
   "problems": [
     {
       "frontendId": "75",
@@ -23,7 +23,7 @@
           "filename": "0075-sort-colors.java",
           "path": "leecode/0075-sort-colors/Java/0075-sort-colors.java",
           "sha": "ca048e6b03993226d75d77c866a715fc4c7ccda2",
-          "lastSyncedAt": "2026-11-08T08:59:24.837Z"
+          "lastSyncedAt": "2026-12-19T19:47:25.609Z"
         }
       ]
     }
