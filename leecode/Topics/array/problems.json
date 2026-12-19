@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T19:42:46.888Z",
+  "updatedAt": "2026-12-19T19:42:59.359Z",
   "problems": [
     {
       "frontendId": "1",
@@ -723,7 +723,7 @@
           "filename": "1186-maximum-subarray-sum-with-one-deletion.java",
           "path": "leecode/1186-maximum-subarray-sum-with-one-deletion/Java/1186-maximum-subarray-sum-with-one-deletion.java",
           "sha": "f51d4e3475c837c63aea9262142ce4be935fd8e2",
-          "lastSyncedAt": "2026-11-23T10:49:04.961Z"
+          "lastSyncedAt": "2026-12-19T19:42:59.359Z"
         }
       ]
     },
