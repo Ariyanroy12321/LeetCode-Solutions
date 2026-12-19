@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-11-08T08:58:33.649Z",
+  "updatedAt": "2026-12-19T19:46:45.217Z",
   "problems": [
     {
       "frontendId": "581",
@@ -23,7 +23,7 @@
           "filename": "0581-shortest-unsorted-continuous-subarray.java",
           "path": "leecode/0581-shortest-unsorted-continuous-subarray/Java/0581-shortest-unsorted-continuous-subarray.java",
           "sha": "d61c2f22b0675f396790defcd106b28bddfdd22f",
-          "lastSyncedAt": "2026-11-08T08:58:33.649Z"
+          "lastSyncedAt": "2026-12-19T19:46:45.217Z"
         }
       ]
     }
