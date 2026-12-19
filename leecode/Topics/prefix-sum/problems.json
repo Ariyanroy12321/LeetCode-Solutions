@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-19T19:47:15.612Z",
+  "updatedAt": "2026-12-19T19:47:38.574Z",
   "problems": [
     {
       "frontendId": "209",
@@ -63,7 +63,7 @@
           "filename": "0713-subarray-product-less-than-k.java",
           "path": "leecode/0713-subarray-product-less-than-k/Java/0713-subarray-product-less-than-k.java",
           "sha": "646dd2eeaf030d4363f414a9f637e8b520eb9e94",
-          "lastSyncedAt": "2026-11-08T08:59:38.591Z"
+          "lastSyncedAt": "2026-12-19T19:47:38.574Z"
         }
       ]
     },
