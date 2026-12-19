@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T19:48:02.344Z",
+  "updatedAt": "2026-12-19T19:48:10.048Z",
   "problems": [
     {
       "frontendId": "1",
@@ -683,7 +683,7 @@
           "filename": "0977-squares-of-a-sorted-array.java",
           "path": "leecode/0977-squares-of-a-sorted-array/Java/0977-squares-of-a-sorted-array.java",
           "sha": "e939aa926a62da3ab1058276e56f9a49c56903c4",
-          "lastSyncedAt": "2026-11-08T09:00:17.738Z"
+          "lastSyncedAt": "2026-12-19T19:48:10.048Z"
         }
       ]
     },
