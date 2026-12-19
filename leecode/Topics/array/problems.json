@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T19:46:45.217Z",
+  "updatedAt": "2026-12-19T19:47:08.969Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "0018-4sum.java",
           "path": "leecode/0018-4sum/Java/0018-4sum.java",
           "sha": "382c774a0f9fc20fd6e9c716fba268466d2ca3db",
-          "lastSyncedAt": "2026-11-08T08:59:01.998Z"
+          "lastSyncedAt": "2026-12-19T19:47:08.969Z"
         }
       ]
     },
