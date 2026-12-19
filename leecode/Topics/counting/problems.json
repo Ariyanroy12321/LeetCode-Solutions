@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-19T19:45:03.160Z",
+  "updatedAt": "2026-12-19T19:45:12.045Z",
   "problems": [
     {
       "frontendId": "169",
@@ -63,7 +63,7 @@
           "filename": "0387-first-unique-character-in-a-string.java",
           "path": "leecode/0387-first-unique-character-in-a-string/Java/0387-first-unique-character-in-a-string.java",
           "sha": "93466f912635c384b8b9bbc47d59bf9413f8aa8f",
-          "lastSyncedAt": "2026-11-08T08:56:29.913Z"
+          "lastSyncedAt": "2026-12-19T19:45:12.045Z"
         }
       ]
     },
