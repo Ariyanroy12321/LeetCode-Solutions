@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T19:48:35.594Z",
+  "updatedAt": "2026-12-19T19:49:15.268Z",
   "problems": [
     {
       "frontendId": "1",
@@ -63,7 +63,7 @@
           "filename": "0012-integer-to-roman.cpp",
           "path": "leecode/0012-integer-to-roman/C++/0012-integer-to-roman.cpp",
           "sha": "7de212d0a8987749ae40882eeacff66de42b66ad",
-          "lastSyncedAt": "2026-11-08T09:01:38.888Z"
+          "lastSyncedAt": "2026-12-19T19:49:15.268Z"
         }
       ]
     },
