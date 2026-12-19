@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T19:49:26.369Z",
+  "updatedAt": "2026-12-19T20:25:08.760Z",
   "problems": [
     {
       "frontendId": "1",
@@ -17,6 +17,14 @@
       "folderPath": "leecode/0001-two-sum/",
       "readmePath": "leecode/0001-two-sum/README.md",
       "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0001-two-sum.java",
+          "path": "leecode/0001-two-sum/Java/0001-two-sum.java",
+          "sha": "63e24523a4c809415ddeb63d0cc25626b0e5bc18",
+          "lastSyncedAt": "2026-12-19T20:25:08.760Z"
+        },
         {
           "language": "Python",
           "extension": ".py",
