@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-19T19:44:04.978Z",
+  "updatedAt": "2026-12-19T19:44:07.544Z",
   "problems": [
     {
       "frontendId": "175",
@@ -163,7 +163,7 @@
           "filename": "1978-employees-whose-manager-left-the-company.sql",
           "path": "leecode/1978-employees-whose-manager-left-the-company/1978-employees-whose-manager-left-the-company.sql",
           "sha": "bf77e076a83d26305e38dc6f406e85a3c72cbe6d",
-          "lastSyncedAt": "2026-11-08T08:54:56.109Z"
+          "lastSyncedAt": "2026-12-19T19:44:07.544Z"
         }
       ]
     }
