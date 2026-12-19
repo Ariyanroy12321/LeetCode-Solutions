@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-19T19:46:03.810Z",
+  "updatedAt": "2026-12-19T19:47:15.612Z",
   "problems": [
     {
       "frontendId": "167",
@@ -43,7 +43,7 @@
           "filename": "0209-minimum-size-subarray-sum.java",
           "path": "leecode/0209-minimum-size-subarray-sum/Java/0209-minimum-size-subarray-sum.java",
           "sha": "5239a4a1cc34f3fd2be625230eb7ea3f0e53a992",
-          "lastSyncedAt": "2026-11-08T08:59:11.272Z"
+          "lastSyncedAt": "2026-12-19T19:47:15.612Z"
         }
       ]
     },
