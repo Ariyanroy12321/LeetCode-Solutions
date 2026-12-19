@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-19T19:43:59.543Z",
+  "updatedAt": "2026-12-19T19:44:02.581Z",
   "problems": [
     {
       "frontendId": "175",
@@ -63,7 +63,7 @@
           "filename": "0177-nth-highest-salary.sql",
           "path": "leecode/0177-nth-highest-salary/MySQL/0177-nth-highest-salary.sql",
           "sha": "678ddb9843a8f45e10092670b6206738686cab56",
-          "lastSyncedAt": "2026-11-08T08:54:45.688Z"
+          "lastSyncedAt": "2026-12-19T19:44:02.581Z"
         }
       ]
     },
