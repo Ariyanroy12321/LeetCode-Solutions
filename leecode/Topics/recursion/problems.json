@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-19T19:43:50.420Z",
+  "updatedAt": "2026-12-19T19:45:32.046Z",
   "problems": [
     {
       "frontendId": "2",
@@ -23,7 +23,7 @@
           "filename": "0002-add-two-numbers.java",
           "path": "leecode/0002-add-two-numbers/Java/0002-add-two-numbers.java",
           "sha": "0bac8b64ae43153ee5ae54a3645be12c8fcee624",
-          "lastSyncedAt": "2026-11-08T08:56:56.006Z"
+          "lastSyncedAt": "2026-12-19T19:45:32.046Z"
         }
       ]
     },
