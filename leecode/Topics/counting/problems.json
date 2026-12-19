@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-11-08T09:00:51.481Z",
+  "updatedAt": "2026-12-19T19:44:29.895Z",
   "problems": [
     {
       "frontendId": "169",
@@ -43,7 +43,7 @@
           "filename": "0383-ransom-note.java",
           "path": "leecode/0383-ransom-note/Java/0383-ransom-note.java",
           "sha": "d54d5b8fdcd6e364ea573f35aa94825ff8ece233",
-          "lastSyncedAt": "2026-11-08T08:55:34.363Z"
+          "lastSyncedAt": "2026-12-19T19:44:29.895Z"
         }
       ]
     },
