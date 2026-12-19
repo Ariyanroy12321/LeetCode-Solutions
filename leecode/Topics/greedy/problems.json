@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-19T19:42:46.888Z",
+  "updatedAt": "2026-12-19T19:44:36.147Z",
   "problems": [
     {
       "frontendId": "11",
@@ -83,7 +83,7 @@
           "filename": "0409-longest-palindrome.java",
           "path": "leecode/0409-longest-palindrome/Java/0409-longest-palindrome.java",
           "sha": "8873c599a5f29a54466b3ac28368c82b5914ff24",
-          "lastSyncedAt": "2026-11-08T08:55:44.488Z"
+          "lastSyncedAt": "2026-12-19T19:44:36.147Z"
         }
       ]
     },
