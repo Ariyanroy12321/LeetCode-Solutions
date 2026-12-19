@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T19:47:55.225Z",
+  "updatedAt": "2026-12-19T19:48:02.344Z",
   "problems": [
     {
       "frontendId": "5",
@@ -343,7 +343,7 @@
           "filename": "0189-rotate-array.java",
           "path": "leecode/0189-rotate-array/Java/0189-rotate-array.java",
           "sha": "9db55f0c39a2233b458d92d7edec2b70a2163194",
-          "lastSyncedAt": "2026-11-08T09:00:07.819Z"
+          "lastSyncedAt": "2026-12-19T19:48:02.344Z"
         }
       ]
     },
