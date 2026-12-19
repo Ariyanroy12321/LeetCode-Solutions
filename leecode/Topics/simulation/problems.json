@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T19:41:09.112Z",
+  "updatedAt": "2026-12-19T19:46:59.861Z",
   "problems": [
     {
       "frontendId": "844",
@@ -23,7 +23,7 @@
           "filename": "0844-backspace-string-compare.java",
           "path": "leecode/0844-backspace-string-compare/Java/0844-backspace-string-compare.java",
           "sha": "5546d3a24c3254f71dc16f3197cdf3a31d608acb",
-          "lastSyncedAt": "2026-11-08T08:58:49.705Z"
+          "lastSyncedAt": "2026-12-19T19:46:59.861Z"
         }
       ]
     },
