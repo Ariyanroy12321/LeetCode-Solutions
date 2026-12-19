@@ -5,8 +5,28 @@
     "name": "Bucket Sort",
     "tagId": "61060"
   },
-  "updatedAt": "2026-11-08T08:56:00.919Z",
+  "updatedAt": "2026-12-19T19:40:19.016Z",
   "problems": [
+    {
+      "frontendId": "164",
+      "title": "Maximum Gap",
+      "slug": "maximum-gap",
+      "problemName": "0164-maximum-gap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-gap/",
+      "folderPath": "leecode/0164-maximum-gap/",
+      "readmePath": "leecode/0164-maximum-gap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0164-maximum-gap.java",
+          "path": "leecode/0164-maximum-gap/Java/0164-maximum-gap.java",
+          "sha": "c27b874e05eab96ea970500b2c8549bf234d4a18",
+          "lastSyncedAt": "2026-12-19T19:40:19.016Z"
+        }
+      ]
+    },
     {
       "frontendId": "451",
       "title": "Sort Characters By Frequency",
