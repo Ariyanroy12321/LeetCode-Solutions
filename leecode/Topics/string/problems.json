@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T19:42:52.811Z",
+  "updatedAt": "2026-12-19T19:43:09.035Z",
   "problems": [
     {
       "frontendId": "3",
@@ -223,7 +223,7 @@
           "filename": "0647-palindromic-substrings.java",
           "path": "leecode/0647-palindromic-substrings/Java/0647-palindromic-substrings.java",
           "sha": "f90e7e1cdef4677b7cf2fc139a1339a32a70a377",
-          "lastSyncedAt": "2026-11-21T13:24:25.993Z"
+          "lastSyncedAt": "2026-12-19T19:43:09.035Z"
         }
       ]
     },
