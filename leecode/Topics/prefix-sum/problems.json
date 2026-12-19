@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-11-27T20:02:30.590Z",
+  "updatedAt": "2026-12-19T19:40:10.492Z",
   "problems": [
     {
       "frontendId": "209",
@@ -24,6 +24,26 @@
           "path": "leecode/0209-minimum-size-subarray-sum/Java/0209-minimum-size-subarray-sum.java",
           "sha": "5239a4a1cc34f3fd2be625230eb7ea3f0e53a992",
           "lastSyncedAt": "2026-11-08T08:59:11.272Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "leecode/0238-product-of-array-except-self/",
+      "readmePath": "leecode/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0238-product-of-array-except-self.java",
+          "path": "leecode/0238-product-of-array-except-self/Java/0238-product-of-array-except-self.java",
+          "sha": "3b533d0b5e1c2b3e07559a60fd86282089245343",
+          "lastSyncedAt": "2026-12-19T19:40:10.492Z"
         }
       ]
     },
